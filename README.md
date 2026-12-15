@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Carson Loedel: ML Intern at Solstone, CS @ Colorado State, AI & Machine Learning" />
+<img src="./assets/header.svg" width="100%" alt="Carson Loedel: ML Contractor at Solstone, CS @ Colorado State, AI & Machine Learning" />
 
 <a href="https://www.linkedin.com/in/carson-loedel"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>&nbsp;<a href="https://github.com/carsonloedel"><img src="./assets/btn-github.svg" /></a>&nbsp;<img src="./assets/btn-location.svg" />
 
@@ -10,13 +10,14 @@
 
 <img src="./assets/projects.svg" width="100%" alt="Featured projects" />
 
+<a href="https://github.com/GegeeTs/CS435-FinalProject"><img src="./assets/btn-cs435.svg" alt="CS435 accident hotspot project" /></a>
 <a href="https://github.com/carsonloedel/CS440-Final-Project"><img src="./assets/btn-cs440.svg" alt="CS440 Final Project" /></a>
 <a href="https://github.com/solstone-journal"><img src="./assets/btn-solstone.svg" /></a>
 <a href="https://github.com/carsonloedel"><img src="./assets/btn-repos.svg" /></a>
 
 <br/><br/>
 
-<img src="./assets/career.svg" width="100%" alt="Machine Learning Intern at Solstone, experience at ASTECH Engineered Products and education at Colorado State University" />
+<img src="./assets/career.svg" width="100%" alt="Machine Learning Contractor at Solstone, experience at ASTECH Engineered Products and education at Colorado State University" />
 
 <a href="https://www.linkedin.com/in/carson-loedel"><img src="./assets/btn-hire.svg" /></a>
 

@@ -8,7 +8,7 @@ os.makedirs(OUT, exist_ok=True)
 
 # ============================ CONFIG ============================
 NAME = "CARSON LOEDEL"
-ROLE = "ML INTERN @ SOLSTONE // CS @ COLORADO STATE // AI & ML"
+ROLE = "ML CONTRACTOR @ SOLSTONE // CS @ COLORADO STATE // AI & ML"
 BIO = [
     "Fine-tuning and distilling vision-language models at Solstone.",
     "Senior CS student who also ships C++ firmware and data tools.",
@@ -17,7 +17,7 @@ LANGS = [("PYTHON", 9), ("C++", 8), ("JAVA", 8), ("C", 7), ("SQL", 7), ("MATLAB"
 TOOL_GROUPS = [
     ("ML / DATA", ["LoRA / 4-bit", "Distillation", "Vision-language models", "Model evaluation", "scikit-learn", "pandas", "Jupyter"]),
     ("EMBEDDED", ["Arduino Mega", "FT800", "State machines", "HMI design"]),
-    ("BACKEND / DB", ["PostgreSQL", "SQL Server", "SSMS", "Postman", "Epicor ERP"]),
+    ("BIG DATA / DB", ["PySpark", "HDFS", "Streamlit", "PostgreSQL", "SQL Server", "Epicor ERP"]),
     ("WORKFLOW", ["Git / GitHub", "VS Code", "Agile & Scrum", "Slack"]),
 ]
 PROJECTS = [  # name, line 1, line 2, stack, status
@@ -27,11 +27,11 @@ PROJECTS = [  # name, line 1, line 2, stack, status
      "11 categories: micro-F1 0.60 vs 0.36.", "PYTHON · OLLAMA · QWEN 4B · SKLEARN · CS440 TEAM PROJECT", "COMPLETE"),
     ("NBA-OUTCOME-PREDICTOR", "40+ seasons · 6 models · 15+ engineered team stats;",
      "leak-free time-series CV.", "PYTHON · SKLEARN · PANDAS", "COMPLETE"),
-    ("DISTANCE-TOUR", "Route optimization backend minimizing total",
-     "travel distance; built with an Agile team.", "JAVA", "COMPLETE"),
+    ("US-ACCIDENT-HOTSPOTS", "7.7M accident records on Spark/HDFS: grid hotspots,",
+     "K-Means clusters, filterable Streamlit map.", "PYSPARK · HDFS · K-MEANS · STREAMLIT · CS435 TEAM PROJECT", "COMPLETE"),
 ]
 JOBS = [  # (title, company/dates, bullets)
-    ("MACHINE LEARNING INTERN", "SOLSTONE / SOL PBC · REMOTE · NOV 2026 – NOW", [
+    ("MACHINE LEARNING CONTRACTOR", "SOLSTONE / SOL PBC · REMOTE · NOV 2026 – NOW", [
         "LoRA-distilled a small VLM to classify screens",
         "Near large-model accuracy, lower cost per frame",
         "4-bit LoRA on a consumer GPU (fp32 compute fix)",
@@ -48,14 +48,14 @@ JOBS = [  # (title, company/dates, bullets)
 EDUCATION_HEAD = ("COLORADO STATE UNIVERSITY", "B.S. CS · AI/ML · MINOR MATH · MAY 2027")
 EDUCATION = [
     "Machine Learning · Artificial Intelligence",
-    "Big Data · Database Systems · Operating Systems",
-    "Algorithms · Optimization · Intro to AI (CS440)",
+    "Database Systems · Operating Systems · Algorithms",
+    "Big Data (CS435) · Intro to AI (CS440)",
     "Seeking: ML / software / embedded roles",
 ]
 LOCATION = "FORT COLLINS, CO"
 TYPING = ["fine-tuning VLMs with LoRA...", "distilling big models into small ones...",
           "building eval scorecards...", "writing C++ firmware...", "shipping to production..."]
-CURRENTLY = "ML intern at Solstone, distilling vision-language models · CS senior at CSU"
+CURRENTLY = "ML contractor at Solstone, distilling vision-language models · CS senior at CSU"
 # Filled in automatically by the weekly GitHub Action (leave as is)
 import datetime
 LAST_SYNC = os.environ.get("LAST_SYNC") or datetime.date.today().isoformat()
@@ -213,7 +213,7 @@ def header():
     w, h = 900, 330
     b = shell(w, h, "01", "SYS://PROFILE.INIT")
     boot = ["> booting profile.sys ........ OK", "> loading modules: ml, embedded, backend ... OK",
-            "> status: ML INTERN @ SOLSTONE · ACTIVE"]
+            "> status: ML CONTRACTOR @ SOLSTONE · ACTIVE"]
     for i, line in enumerate(boot):
         b += (f'<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="{0.4+i*0.5}s" '
               f'dur=".1s" fill="freeze"/>' + t(40, 66 + i * 17, line, 11, DIM if i < 2 else MAG, "500") + '</g>')
@@ -352,6 +352,7 @@ BUTTONS = {
     "btn-location": ("BASED IN", None, BG, TXT, "FORT COLLINS, CO"),
     "btn-solstone": ("SOLSTONE JOURNAL", "›", BG, MAG, None),
     "btn-cs440": ("SKILL CLASSIFIER", "›", BG, CY, None),
+    "btn-cs435": ("HOTSPOT MAP", "›", BG, CY, None),
     "btn-repos": ("VIEW ALL REPOSITORIES", "›", BG, CY, None),
     "btn-hire": ("HIRING? LET'S CONNECT ON LINKEDIN", "in", CY, BG, None),
 }
